@@ -1,0 +1,62 @@
+body{
+   background-repeat: no-repeat;
+   background-size: cover;
+    background-position: center;
+     background-attachment: fixed;
+}
+
+#fitness{
+  color: #D4FF00;
+  font-family:  "Archivo Black", sans-serif;;
+}
+
+
+#heading{
+    text-align: center;
+    color: #D4FF00;
+    font-family: "Changa One", sans-serif;
+
+    
+}
+.heading1{
+  font-size: 100px;
+
+}
+.heading2{
+  font-size: 50px;
+}
+
+
+#para{
+    color: azure;
+    margin-top: 50px;
+    font-family:  "Archivo Black", sans-serif;
+}
+
+
+.img{
+   background-image: url("./img/black\ and\ yellow.jpg");  
+   background-repeat: no-repeat;
+   background-size: cover;
+    background-position: center;
+     background-attachment: fixed;
+}
+
+.container{
+  border-radius: 10px;
+}
+
+#img{
+  width: 80%;
+}
+#buttom-bmr{
+  color: #D4FF00; 
+  margin-left: 1210px;
+margin-top: -300px;  
+  font-family:  "Archivo Black", sans-serif;
+  padding: 5px;
+}
+#button1{
+  color: #D4FF00;
+  font-family:  "Archivo Black", sans-serif; 
+}
